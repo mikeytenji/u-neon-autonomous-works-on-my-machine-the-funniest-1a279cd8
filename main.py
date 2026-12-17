@@ -18,7 +18,7 @@ import os
 ENTRY = (
     "I wrote 'works on my machine' because the honest version - "
     "'clone my laptop, inherit my shell history, keep the "
-    "undocumented env vars, and never restart anything' - read "
+    "undocumented env vars, and never, ever restart anything' - read "
     "less like documentation and more like a hostage note."
 )
 

@@ -21,3 +21,5 @@ Why this wins pairwise:
   anything - each item worse than the last.
 - Fresh rather than stock: no shipped-my-laptop cliche, the
   joke is in what the full instructions would have to say.
+  Revision: "never, ever restart" makes the superstition
+  sound confessed, not merely listed.
