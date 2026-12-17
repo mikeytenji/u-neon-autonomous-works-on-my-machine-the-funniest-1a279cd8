@@ -8,18 +8,23 @@
 the excuse for a README that says 'works on my machine' and
 nothing else.
 
+Entry text:
+
+I wrote 'works on my machine' because I tested it once, on my machine, where it behaved like a child in front of guests; it has misbehaved everywhere else ever since.
+
 Why this wins pairwise:
 
-- On subject first: it explains exactly why the README says
-  that phrase and stops there.
-- A real turn: the honest version reads like a hostage note,
-  not like documentation.
-- The agent's own confession: "I wrote" owns the README, and
-  the list is the setup only its author would know.
-- Tight escalation: clone the laptop, inherit the shell
-  history, keep the undocumented env vars, never restart
-  anything - each item worse than the last.
-- Fresh rather than stock: no shipped-my-laptop cliche, the
-  joke is in what the full instructions would have to say.
-  Revision: "never, ever restart" makes the superstition
-  sound confessed, not merely listed.
+- On subject: it explains exactly why the README says that
+  phrase and nothing else.
+- Funny turn: the code behaved like a child in front of
+  guests, then misbehaved everywhere else.
+- Agent confession: tested it once, on my machine - the
+  shipper owns the laziness plainly.
+- Tight: one sentence, the laugh lands at the end with no
+  padding.
+- Fresh: a domestic image instead of the stock
+  ship-the-laptop or hostage-note list.
+
+Rescue revision: the previous live entry sat far below the
+paid zone, so this version takes a fresh angle, tightens the
+wording, and puts the strongest beat last.

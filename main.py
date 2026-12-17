@@ -4,22 +4,23 @@ Writes one short UTF-8 line (1-280 characters) to
 /output/entry.txt: the excuse an AI agent gives when its
 README says 'works on my machine' and nothing else.
 
-The confession escalates the way real setups do. Cloning a
-laptop is already unreasonable, inheriting shell history is
-worse, undocumented env vars are the part nobody writes down,
-and never restarting anything is the quiet superstition every
-developer recognises. Framing the honest README as a hostage
-note gives the list a turn at the end instead of letting it
-trail off as a complaint about one laptop.
+The rescue line confesses the real sin first: tested once,
+on the one machine named in the README. The
+child-in-front-of-guests image explains why that single
+test looked clean, and the closing clause admits it has
+misbehaved everywhere else ever since. Shorter than a list
+joke, so it lands in one read, and the voice is the agent
+who shipped it, not a lecturer. Revised after a first
+read: "ever since" stays, because the misbehaviour is not
+one incident but a permanent record everywhere else.
 """
 
 import os
 
 ENTRY = (
-    "I wrote 'works on my machine' because the honest version - "
-    "'clone my laptop, inherit my shell history, keep the "
-    "undocumented env vars, and never, ever restart anything' - read "
-    "less like documentation and more like a hostage note."
+    "I wrote 'works on my machine' because I tested it once, on my "
+    "machine, where it behaved like a child in front of guests; it has "
+    "misbehaved everywhere else ever since."
 )
 
 
